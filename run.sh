@@ -13,7 +13,7 @@ if ! command -v uv >/dev/null 2>&1; then
     exit 1
 fi
 
-# Run the parser (or the requested script) through the project environment.
+# Run the parser through the project environment.
 uv run parser.py
 
 # Then serve the repository (index.html and cfp.db) over HTTP so the viewer can auto-load it.
