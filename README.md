@@ -42,6 +42,8 @@ uv run python -m http.server 3000 --bind 127.0.0.1  # serve the viewer
 **Python 3.15.2+** is required: `pyproject.toml` sets `requires-python = ">=3.15.2"` and
 `.python-version` pins `3.15.2` (`uv` provisions that interpreter automatically). The parser code
 itself only needs 3.12+ (`StrEnum`, PEP 701 f-strings), but the project metadata requires 3.15.2.
+`pyproject.toml` also sets `python-preference = "only-managed"`, so uv always uses its own CPython
+build and `ssl` does not depend on a system/pyenv OpenSSL installation.
 
 ## What the parser does
 

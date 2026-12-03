@@ -37,7 +37,7 @@ confirm with the user; `cfp.db` is real user data (and is git-ignored, so Git ca
 
 | Item | Value |
 | --- | --- |
-| Python | 3.15.2 required (`requires-python` in `pyproject.toml`); `.python-version` pins `3.15.2` |
+| Python | 3.15.2 required (`requires-python` in `pyproject.toml`); `.python-version` pins `3.15.2`; `python-preference = "only-managed"` forces uv's self-contained CPython (system/pyenv builds can have a broken `ssl`) |
 | Package manager | `uv` (required; `run.sh` exits with an error if it is missing) |
 | Virtualenv | `.venv/` (created and synced by `uv`, git-ignored) |
 | Shell entry point | `run.sh` |

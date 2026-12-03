@@ -15,3 +15,9 @@ dependencies = [
     "typing-extensions==4.16.0",
     "urllib3==2.8.0",
 ]
+
+[tool.uv]
+# Always use a uv-managed CPython so `ssl` is self-contained. System and pyenv builds can be
+# linked against a Homebrew OpenSSL that later disappears (e.g. openssl@3 -> openssl@4),
+# which makes requests fail with "the SSL module is not available".
+python-preference = "only-managed"
