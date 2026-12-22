@@ -1,5 +1,9 @@
 # IEEE Computer Society — Calls for Papers Processor
 
+#### Important notice.
+As of 12/22/2026 the License was changed to MITNC-1.0
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Scrapes the IEEE Computer Society **Calls for Papers** page, turns every call into a CSV record,
 diffs the result against the previously stored `cfp.db`, and writes the refreshed database back.
 `index.html` is a standalone viewer for that file.
