@@ -13,7 +13,7 @@ dependencies = [
     "idna==3.22",
     "lxml==6.2.1",
     "requests==2.34.2",
-    "soupsieve==4.1.5",
+    "soupsieve==4.1.6",
     "typing-extensions==4.16.0",
     "urllib3==2.8.1",
 ]

@@ -166,13 +166,13 @@ Opening `index.html` directly from disk still works; you just have to pick the f
 | Package | Version | Role |
 | --- | --- | --- |
 | `beautifulsoup4` | 4.15.0 | HTML parsing |
-| `lxml` | 6.1.3 | Parser backend |
+| `lxml` | 6.2.1 | Parser backend |
 | `requests` | 2.34.2 | HTTP client |
-| `certifi` | 2026.10.23 | CA certificates for `requests` |
-| `charset-normalizer` | 3.5.2 | `requests` transitive dep |
-| `idna` | 3.20 | `requests` transitive dep |
-| `urllib3` | 2.8.0 | `requests` transitive dep |
-| `soupsieve` | 4.0.1 | CSS selectors for BeautifulSoup |
+| `certifi` | 2026.11.20 | CA certificates for `requests` |
+| `charset-normalizer` | 3.5.3 | `requests` transitive dep |
+| `idna` | 3.22 | `requests` transitive dep |
+| `urllib3` | 2.8.1 | `requests` transitive dep |
+| `soupsieve` | 4.1.6 | CSS selectors for BeautifulSoup |
 | `typing_extensions` | 4.16.0 | Backports |
 
 Dependencies are declared with exact pins in `pyproject.toml` and locked with hashes in `uv.lock`.
